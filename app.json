@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "NEXO",
+    "slug": "nexo-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.nexo.app"
+    },
+    "splash": {
+      "backgroundColor": "#071426"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
